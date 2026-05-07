@@ -1,0 +1,5 @@
+regime,n,Liberal democracy,Polyarchy,V-Dem corruption,Civil liberties,WGI Voice,WGI Gov. effectiveness,WGI Rule of law,WGI Corruption control,Life satisfaction,Gini index,log(Homicide)
+0,40,0.51,0.63,0.4,0.79,0.26,0.23,0.17,0.06,5.69,32.55,0.57
+1,25,0.41,0.53,0.53,0.69,-0.04,-0.04,-0.16,-0.23,5.54,40.2,1.79
+2,13,0.82,0.87,0.02,0.94,1.47,1.66,1.74,1.93,7.37,30.11,0.04
+3,14,0.14,0.25,0.7,0.39,-1.05,-0.04,-0.39,-0.42,5.4,34.91,0.54

@@ -1,0 +1,12 @@
+k,Covariance,BIC
+1,full (unimodal null),1375.84
+4,spherical,1339.66
+3,spherical,1339.89
+2,spherical,1342.26
+3,diag,1344.14
+2,diag,1346.86
+5,tied,1347.81
+3,tied,1347.86
+4,tied,1348.79
+2,full,1351.12
+5,spherical,1352.04

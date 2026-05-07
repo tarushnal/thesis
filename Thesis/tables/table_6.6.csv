@@ -1,0 +1,8 @@
+k,PAC,Max cohesion ratio,Survives (thr=0.8),Survives (thr=1.0),Survives (thr=1.2)
+2,0.067,1.495,False,False,False
+3,0.349,1.455,False,False,False
+4,0.122,0.838,False,True,True
+5,0.237,1.14,False,False,True
+6,0.273,1.595,False,False,False
+7,0.27,1.067,False,False,True
+8,0.251,inf,False,False,False

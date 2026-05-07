@@ -1,0 +1,12 @@
+Outcome,n,η²,95% CI lower,95% CI upper
+Liberal democracy,88,0.472,0.341,0.618
+Polyarchy,88,0.449,0.318,0.591
+V-Dem corruption,88,0.367,0.227,0.532
+Civil liberties,88,0.457,0.3,0.646
+WGI Voice,91,0.5,0.368,0.644
+WGI Gov. effectiveness,91,0.321,0.188,0.489
+WGI Rule of law,91,0.378,0.241,0.549
+WGI Corruption control,91,0.462,0.282,0.637
+Life satisfaction,88,0.425,0.277,0.59
+Gini index,73,0.32,0.15,0.549
+log(Homicide),82,0.291,0.135,0.511

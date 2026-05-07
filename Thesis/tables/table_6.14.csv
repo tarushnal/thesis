@@ -1,0 +1,9 @@
+Country,Margin,Top 1,Top 2,Liberal democracy,Polyarchy,V-Dem corruption,Civil liberties,WGI Voice,WGI Gov. effectiveness,WGI Rule of law,WGI Corruption control,Life satisfaction,Gini index,log(Homicide)
+Pakistan,0.288,R3 (0.64),R1 (0.36),0.24 [btwn],0.38 [btwn],0.90 [out],0.48 [btwn],-0.86 [btwn],-0.58 [out],-0.69 [out],-0.85 [out],5.05 [out],29.60 [out],1.31 [btwn]
+Ethiopia,0.354,R1 (0.68),R3 (0.32),0.15 [btwn],0.31 [btwn],0.56 [btwn],0.52 [btwn],-1.06 [out],-0.63 [out],-0.50 [out],-0.42 [btwn],4.23 [out],31.10 [out],NA
+Kyrgyzstan,0.448,R0 (0.70),R3 (0.26),0.27 [btwn],0.41 [btwn],0.81 [out],0.67 [btwn],-0.54 [btwn],-0.69 [out],-0.99 [out],-1.08 [out],5.70 [out],28.50 [out],0.87 [out]
+Slovenia,0.453,R0 (0.73),R1 (0.27),0.68 [out],0.76 [out],0.14 [out],0.88 [out],0.94 [out],1.10 [out],1.04 [out],0.79 [out],6.48 [out],24.30 [out],-0.49 [out]
+Brazil,0.481,R0 (0.74),R1 (0.26),0.53 [out],0.69 [out],0.54 [out],0.68 [out],0.28 [out],-0.40 [out],-0.25 [out],-0.45 [out],6.33 [out],52.48 [out],3.13 [out]
+Cyprus,0.573,R1 (0.78),R0 (0.21),0.68 [out],0.81 [out],0.18 [out],0.89 [out],0.94 [out],0.83 [out],0.63 [out],0.44 [out],6.20 [out],31.66 [out],0.25 [out]
+Venezuela,0.6,R0 (0.80),R1 (0.20),0.06 [out],0.21 [out],0.96 [out],0.33 [out],-1.52 [out],-1.83 [out],-2.30 [out],-1.58 [out],4.96 [out],NA,3.40 [out]
+Croatia,0.643,R0 (0.82),R1 (0.18),0.64 [out],0.75 [out],0.29 [out],0.87 [out],0.55 [out],0.48 [out],0.29 [out],0.09 [out],5.84 [out],29.48 [out],-0.08 [out]

@@ -1,0 +1,5 @@
+Regime,n,Within-regime mean distance,Nearest centroid distance,Mean between-regime distance,Cohesion ratio
+0,40,3.307,5.956,6.209,0.555
+1,25,4.992,5.956,6.43,0.838
+2,13,2.448,6.426,7.002,0.381
+3,14,3.704,6.095,7.003,0.608

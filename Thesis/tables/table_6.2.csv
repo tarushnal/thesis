@@ -1,0 +1,9 @@
+Model,Held-out log-likelihood
+KDE (Silverman),-7.093
+GMM k=1 (spherical),-7.326
+GMM k=2 (spherical),-7.162
+GMM k=3 (spherical),-7.1
+GMM k=4 (spherical),-7.081
+GMM k=5 (spherical),-7.233
+GMM k=6 (spherical),-7.255
+GMM k=7 (spherical),-7.247
